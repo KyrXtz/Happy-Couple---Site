@@ -1,9 +1,9 @@
 # Happy Couple — Site
 
-Marketing and legal pages for the **Happy Couple** app, served via GitHub Pages.
+Marketing and legal pages for the **Happy Couple** app.
 
-- Homepage: https://kyrxtz.github.io/Happy-Couple---Site/
-- Privacy Policy: https://kyrxtz.github.io/Happy-Couple---Site/privacy.html
-- Terms of Service: https://kyrxtz.github.io/Happy-Couple---Site/terms.html
+- Homepage: https://happycouple.ddns.net/
+- Privacy Policy: https://happycouple.ddns.net/privacy.html
+- Terms of Service: https://happycouple.ddns.net/terms.html
 
 Static HTML + one shared `styles.css`. No build step.
