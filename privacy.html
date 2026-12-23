@@ -31,7 +31,7 @@
     <div class="wrap">
       <a class="back-home" href="index.html">← Back to home</a>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 28 November 2026</p>
+      <p class="updated">Last updated: 23 December 2026</p>
 
       <div class="callout">
         <strong>The short version:</strong> Happy Couple is built so that we can't see your budget.
@@ -140,8 +140,9 @@
       installed; that list is not sent anywhere. Nothing the app reads from your notifications is sent to
       us or to anyone else, except the following, and only if you agree to it. You can turn the feature
       off in the app at any time, and remove the app's notification access in Android's settings.</p>
-      <p>When you turn the feature on, the app also turns on "Share anonymous usage data", which helps us
-      improve how it reads payment notifications. While it is on, the app sends us, through Sentry, the
+      <p>When you turn the feature on, the app also turns on "Share anonymous usage data", one switch
+      for two things: the usage statistics described below, and the layouts of payment notifications, which
+      help us improve how the app reads them. While both are on, the app sends us, through Sentry, the
       layout of the notifications it reads from the apps you chose, with every number turned into 9 and
       every word that is not a common payment word (such as a shop, a person or a place) blurred into
       letters like XXXX, together with the app's name, what the app made of the notification, and what you
@@ -171,6 +172,24 @@
       standard technical and diagnostic information in accordance with their own privacy policies, to
       deliver the app and process subscriptions.</p>
 
+      <h3>Usage statistics</h3>
+      <p>The app asks you once whether it may count how it is used. If you agree, or if you turn on
+      automatic expense tracking on Android or "Share anonymous usage data" yourself, it sends PostHog, an
+      analytics service that stores this data in the European Union: when the app is opened (at most once a
+      day, with roughly how long ago you agreed), which setup steps were finished, which screens were
+      opened, that an expense was added and whether it was typed in the app, added from a widget or found by
+      automatic expense tracking, that a budget was joined, connected to Google or has a partner, that an
+      invitation was shared, that a report was exported, that automatic expense tracking was turned on, that
+      the Premium screen was opened and from which screen, and that a trial or a plan was started and which
+      plan. With each, it sends the app version, Android or iOS, the app's language, the phone's region
+      setting (its country) and whether Premium is on. It never sends amounts, names, categories, notes,
+      email addresses or anything else from your budget. A random number made on your phone when you agree
+      tells one phone from another; it is not linked to your name, your account or your budget. PostHog is
+      set not to store your internet address with these events.</p>
+      <p>You can change your answer at any time under You → Privacy → Share anonymous usage data. Turning it
+      off stops the counting and deletes the random number and anything not sent yet from your phone. We keep
+      these statistics for at most one year.</p>
+
       <h2 id="storage">3. Where your data lives</h2>
       <p>Until you connect Google Sheets, your budget is stored only on your phone. Once you connect, it
       is stored in Google Sheets and Google Drive under your own Google account. The app
@@ -192,6 +211,8 @@
         <li>If you turn on automatic expense tracking, to find card payments in the notifications of the
         payment apps you choose, on your device, or on iPhone to note the Apple Pay payments your
         automation passes to the app.</li>
+        <li>If you agree, to count which steps, screens and features are used, so that we know what to
+        improve.</li>
       </ul>
       <p>We do not use your information for advertising, and we do not sell it.</p>
 
@@ -216,6 +237,7 @@
         <li><strong>Apple App Store</strong> — to process subscription payments on iPhone. See <a href="https://www.apple.com/legal/privacy/" rel="noopener" target="_blank">Apple's Privacy Policy</a>.</li>
         <li><strong>RevenueCat</strong> — to manage and validate subscriptions. See <a href="https://www.revenuecat.com/privacy" rel="noopener" target="_blank">RevenueCat's Privacy Policy</a>.</li>
         <li><strong>Sentry</strong> — to collect crash logs and diagnostic information so we can fix bugs. See <a href="https://sentry.io/privacy/" rel="noopener" target="_blank">Sentry's Privacy Policy</a>.</li>
+        <li><strong>PostHog</strong> — if you agree, to count how the app is used. See <a href="https://posthog.com/privacy" rel="noopener" target="_blank">PostHog's Privacy Policy</a>.</li>
       </ul>
 
       <h2 id="retention">7. Retention &amp; deletion</h2>
@@ -238,10 +260,12 @@
       Google Sheets your budget lives in your Google Drive, where you can already access, edit, and
       export it directly at any time.</p>
       <ul>
+        <li><strong>Lock the app:</strong> turn on App lock under You → Privacy to open the app only with your fingerprint, face or the phone's PIN. The phone checks it; the app never sees your fingerprint or face.</li>
         <li><strong>Remove app access to Google:</strong> visit <a href="https://myaccount.google.com/permissions" rel="noopener" target="_blank">your Google Account's third-party access page</a> and remove Happy Couple.</li>
         <li><strong>Delete your data:</strong> use "Start over" on the You tab for a budget kept on your phone, and delete the budget spreadsheet from your Google Drive for a connected budget.</li>
         <li><strong>Manage your subscription:</strong> on Android, use the Subscriptions section of the Google Play Store; on iPhone, open Settings, tap your name, then Subscriptions.</li>
         <li><strong>Turn off diagnostics:</strong> crash/error reporting is on by default so we can catch problems early, but you can turn it off from <strong>You → Account → Privacy &amp; Data</strong> in the app.</li>
+        <li><strong>Turn off usage statistics:</strong> use "Share anonymous usage data" under You → Privacy.</li>
         <li><strong>Other requests:</strong> contact us using the details below.</li>
       </ul>
 
@@ -263,7 +287,7 @@
 
       <h2 id="contact">12. Contact</h2>
       <p>Questions about this policy or your data? Contact us at
-      <a href="mailto:ankolas21@gmail.com">ankolas21@gmail.com</a>.</p>
+      <a href="mailto:happy.couple.budget@gmail.com">happy.couple.budget@gmail.com</a>.</p>
 
       <p style="margin-top:36px"><a class="back-home" href="index.html">← Back to home</a></p>
     </div>
